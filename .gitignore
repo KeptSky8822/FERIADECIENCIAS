@@ -1,0 +1,55 @@
+# =========================================================================
+# Unity
+# =========================================================================
+/[Ll]ibrary/
+/[Tt]emp/
+/[Ob]j/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+
+# Archivos de caché e índices
+/[Aa]sset[Ss]tore[Tt]ools*
+
+# =========================================================================
+# IDEs & Editores (Visual Studio, Rider, VS Code)
+# =========================================================================
+.vs/
+.idea/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.opendb
+*.VC.db
+
+# VS Code
+.vscode/
+
+# Crash Reports
+sysinfo.txt
+
+# =========================================================================
+# Builds & Compilaciones
+# =========================================================================
+*.apk
+*.aab
+*.unitypackage
+*.app
+
+# =========================================================================
+# Sistema Operativo
+# =========================================================================
+.DS_Store
+.DS_Store?
+ehthumbs.db
+Thumbs.db
