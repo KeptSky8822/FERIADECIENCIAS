@@ -28,7 +28,7 @@ Transform:
   m_GameObject: {fileID: 465557562035588695}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 1.6, z: -0.5}
+  m_LocalPosition: {x: -0.011809231, y: 1.6, z: 0.2}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -167,12 +167,13 @@ Transform:
   m_GameObject: {fileID: 1301633183130324640}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 165.07149, y: -0, z: -310.17862}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
-  - {fileID: 8757792776019620089}
   - {fileID: 1240508080953142968}
+  - {fileID: 2814167842492272072}
+  - {fileID: 8757792776019620089}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &1940069773330457565
@@ -187,13 +188,13 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d5a57f767e5e46a458fc5d3c628d0cbb, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Unity.Netcode.Runtime::Unity.Netcode.NetworkObject
-  GlobalObjectIdHash: 159716478
+  GlobalObjectIdHash: 2736866251
   InScenePlacedSourceGlobalObjectIdHash: 0
   DeferredDespawnTick: 0
   Ownership: 1
   AlwaysReplicateAsRoot: 0
   SynchronizeTransform: 1
-  m_InScenePlaced: 1
+  m_InScenePlaced: 0
   ActiveSceneSynchronization: 0
   SceneMigrationSynchronization: 0
   SpawnWithObservers: 1
@@ -210,7 +211,7 @@ Animator:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1301633183130324640}
   m_Enabled: 1
-  m_Avatar: {fileID: 0}
+  m_Avatar: {fileID: 9000000, guid: fc5f77d339497204b891773a7d8692a2, type: 3}
   m_Controller: {fileID: 9100000, guid: 6ee2808493e595447b2f757a1bcf79bb, type: 2}
   m_CullingMode: 0
   m_UpdateMode: 0
@@ -238,10 +239,55 @@ MonoBehaviour:
   ShowTopMostFoldoutHeaderGroup: 1
   NetworkAnimatorExpanded: 0
   AuthorityMode: 0
-  m_Animator: {fileID: 0}
-  TransitionStateInfoList: []
+  m_Animator: {fileID: 3147510367890587480}
+  TransitionStateInfoList:
+  - IsCrossFadeExit: 0
+    Layer: 0
+    OriginatingState: 1359940412
+    DestinationState: -1631188582
+    TransitionDuration: 0.25
+    TriggerNameHash: -1631188582
+    TransitionIndex: 0
+  - IsCrossFadeExit: 0
+    Layer: 0
+    OriginatingState: -1631188582
+    DestinationState: -623834368
+    TransitionDuration: 0.25
+    TriggerNameHash: -623834368
+    TransitionIndex: 0
+  - IsCrossFadeExit: 0
+    Layer: 0
+    OriginatingState: -623834368
+    DestinationState: -947317503
+    TransitionDuration: 0.25
+    TriggerNameHash: -947317503
+    TransitionIndex: 0
   AnimatorParameterEntries:
-    ParameterEntries: []
+    ParameterEntries:
+    - name: Anim_BackToBack
+      NameHash: 1359940412
+      Synchronize: 1
+      ParameterType: 9
+    - name: Anim_WalkingAway
+      NameHash: -1631188582
+      Synchronize: 1
+      ParameterType: 9
+    - name: Anim_Turn_Ready
+      NameHash: -623834368
+      Synchronize: 1
+      ParameterType: 9
+    - name: Anim_FastDraw_Shoot
+      NameHash: -947317503
+      Synchronize: 1
+      ParameterType: 9
+    - name: Anim_GetShot_Death
+      NameHash: -1402196002
+      Synchronize: 0
+      ParameterType: 9
+    - name: Anim_Foul_Disqualified
+      NameHash: 387318006
+      Synchronize: 0
+      ParameterType: 9
   AnimatorParametersExpanded: 0
 --- !u!82 &6579069478561151003
 AudioSource:
@@ -5194,3 +5240,73 @@ ParticleSystemRenderer:
   m_MeshWeighting1: 1
   m_MeshWeighting2: 1
   m_MeshWeighting3: 1
+--- !u!1001 &2343938627721570851
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 6978522028044168576}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: fc5f77d339497204b891773a7d8692a2, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: fc5f77d339497204b891773a7d8692a2, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: fc5f77d339497204b891773a7d8692a2, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: fc5f77d339497204b891773a7d8692a2, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: fc5f77d339497204b891773a7d8692a2, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: fc5f77d339497204b891773a7d8692a2, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: fc5f77d339497204b891773a7d8692a2, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: fc5f77d339497204b891773a7d8692a2, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: fc5f77d339497204b891773a7d8692a2, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: fc5f77d339497204b891773a7d8692a2, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: fc5f77d339497204b891773a7d8692a2, type: 3}
+      propertyPath: m_Name
+      value: Cowboy_Model
+      objectReference: {fileID: 0}
+    - target: {fileID: 5866666021909216657, guid: fc5f77d339497204b891773a7d8692a2, type: 3}
+      propertyPath: m_Controller
+      value: 
+      objectReference: {fileID: 9100000, guid: 6ee2808493e595447b2f757a1bcf79bb, type: 2}
+    - target: {fileID: 5866666021909216657, guid: fc5f77d339497204b891773a7d8692a2, type: 3}
+      propertyPath: m_ApplyRootMotion
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: fc5f77d339497204b891773a7d8692a2, type: 3}
+--- !u!4 &2814167842492272072 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: fc5f77d339497204b891773a7d8692a2, type: 3}
+  m_PrefabInstance: {fileID: 2343938627721570851}
+  m_PrefabAsset: {fileID: 0}
