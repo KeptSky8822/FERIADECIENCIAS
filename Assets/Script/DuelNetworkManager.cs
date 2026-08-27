@@ -132,7 +132,7 @@ public class DuelNetworkManager : NetworkBehaviour
 
             AnnounceRoundWinnerClientRpc(winnerId, hostScore.Value, clientScore.Value);
 
-            // El ganador se da la vuelta y dispara (PUM)
+            // El ganador se da la vuelta y dispara
             PlayTargetAnimationClientRpc(winnerId, "Anim_Turn_Ready");
             PlayTargetAnimationClientRpc(winnerId, "Anim_FastDraw_Shoot");
 
@@ -169,7 +169,7 @@ public class DuelNetworkManager : NetworkBehaviour
     [ClientRpc]
     private void TriggerAnimationAllClientsClientRpc(string triggerName)
     {
-        PlayerController[] players = FindObjectsByType<PlayerController>(FindObjectsSortMode.None);
+        PlayerController[] players = FindObjectsByType<PlayerController>(FindObjectsInactive.Exclude);
         foreach (var p in players)
         {
             p.PlayAnimation(triggerName);
@@ -179,7 +179,7 @@ public class DuelNetworkManager : NetworkBehaviour
     [ClientRpc]
     private void PlayTargetAnimationClientRpc(ulong targetClientId, string triggerName)
     {
-        PlayerController[] players = FindObjectsByType<PlayerController>(FindObjectsSortMode.None);
+        PlayerController[] players = FindObjectsByType<PlayerController>(FindObjectsInactive.Exclude);
         foreach (var p in players)
         {
             if (p.OwnerClientId == targetClientId)

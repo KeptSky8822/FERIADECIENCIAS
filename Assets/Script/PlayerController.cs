@@ -1,5 +1,6 @@
 using Unity.Netcode;
 using UnityEngine;
+using UnityEngine.InputSystem;
 
 public class PlayerController : NetworkBehaviour
 {
@@ -21,17 +22,44 @@ public class PlayerController : NetworkBehaviour
             animator = GetComponentInChildren<Animator>();
         }
 
-        // Activar la cámara solo para el jugador local
+        // 1. Activar cámara y AudioListener ÚNICAMENTE para el jugador local
         if (playerCamera != null)
         {
             playerCamera.gameObject.SetActive(IsOwner);
+
+            // Buscar el AudioListener en la cámara o en los hijos
+            AudioListener listener = playerCamera.GetComponent<AudioListener>();
+            if (listener == null)
+            {
+                listener = GetComponentInChildren<AudioListener>();
+            }
+
+            // Activar solo si somos el jugador local (IsOwner)
+            if (listener != null)
+            {
+                listener.enabled = IsOwner;
+            }
         }
 
+        // 2. Colocar en la posición inicial del duelo (Cara a Cara)
         SetupPositionsFaceToFace();
 
+        // 3. Limpiar triggers del Animator
         if (animator != null)
         {
             ResetAnimatorTriggers();
+        }
+    }
+
+    private void Update()
+    {
+        // Solo el jugador local puede emitir el disparo
+        if (!IsOwner) return;
+
+        // NUEVO INPUT SYSTEM: Probar disparo con la tecla Espacio
+        if (Keyboard.current != null && Keyboard.current.spaceKey.wasPressedThisFrame)
+        {
+            OnShootPressed();
         }
     }
 
@@ -81,36 +109,68 @@ public class PlayerController : NetworkBehaviour
     {
         if (playerCamera != null && IsOwner)
         {
-            playerCamera.transform.localPosition = new Vector3(0, 1.6f, 0.2f);
-            playerCamera.transform.localRotation = Quaternion.identity; // Mantener la cámara recta (Z=0)
+            // 1. Acercar la cámara al plano de las manos/pecho.
+            // Ajustamos la posición local: X=0 (centro), Y=1.45f (un poco más bajo que los ojos), Z=0.45f (acercar al frente).
+            // Estos valores dependen de la escala de tu modelo; ajusta Z hasta ver las manos.
+            playerCamera.transform.localPosition = new Vector3(0f, 1.45f, 0.45f);
+
+            // 2. Mantener la cámara recta.
+            playerCamera.transform.localRotation = Quaternion.identity;
+
+            // 3. (Opcional) Ajustar el Campo de Visión (Field of View).
+            // Un FoV más bajo (por ejemplo, 50-60) ayuda a ver mejor los detalles cercanos de las manos y el arma.
+            playerCamera.fieldOfView = 50f;
         }
     }
-
     public void PlayAnimation(string triggerName)
     {
-        if (animator == null) return;
+        if (animator == null)
+        {
+            Debug.LogError($"[{gameObject.name}] ¡El componente Animator no está asignado!");
+            return;
+        }
+
+        string stateToPlay = triggerName;
 
         switch (triggerName)
         {
             case "Start_FaceToFace":
                 SetupPositionsFaceToFace();
                 ResetAnimatorTriggers();
+                stateToPlay = "Anim_BackToBack";
                 break;
 
             case "Anim_BackToBack":
                 GirarEspaldaConEspalda();
-                animator.SetTrigger("Anim_BackToBack");
+                stateToPlay = "Anim_BackToBack";
                 break;
 
             case "Anim_Turn_Ready":
                 GirarHaciaRival();
-                animator.SetTrigger("Anim_Turn_Ready");
+                stateToPlay = "Anim_Turn_Ready";
                 break;
 
-            default:
-                animator.SetTrigger(triggerName);
+            case "Anim_WalkingAway":
+                stateToPlay = "Anim_WalkingAway";
+                break;
+
+            case "Anim_FastDraw_Shoot":
+                stateToPlay = "Anim_FastDraw_Shoot";
+                break;
+
+            case "Anim_GetShot_Death":
+                stateToPlay = "Anim_GetShot_Death";
+                break;
+
+            case "Anim_Foul_Disqualified":
+                stateToPlay = "Anim_Foul_Disqualified";
                 break;
         }
+
+        Debug.Log($"[{gameObject.name}] Reproduciendo animación: {stateToPlay}");
+
+        // CAMBIO AQUÍ: Usamos Play o CrossFade directo sin forzar la capa 0
+        animator.Play(stateToPlay, -1, 0f);
     }
 
     private void ResetAnimatorTriggers()
@@ -129,6 +189,7 @@ public class PlayerController : NetworkBehaviour
     {
         if (!IsOwner) return;
 
+        // Feedback de audio y efecto visual
         if (localAudio != null && gunShotSFX != null)
         {
             localAudio.PlayOneShot(gunShotSFX);
@@ -139,6 +200,7 @@ public class PlayerController : NetworkBehaviour
             muzzleFlash.Play();
         }
 
+        // Enviar disparo al servidor con la marca de tiempo de la red
         double currentNetworkTime = NetworkManager.Singleton.ServerTime.Time;
         DuelNetworkManager.Instance.SubmitShotServerRpc(OwnerClientId, currentNetworkTime);
     }

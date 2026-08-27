@@ -27,9 +27,9 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 465557562035588695}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -0.011809231, y: 1.6, z: 0.2}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalRotation: {x: -0.000000013038513, y: -0.000000014901158, z: -0.0000000045838524, w: 1}
+  m_LocalPosition: {x: -0.011809064, y: 1.6000049, z: 0.19999988}
+  m_LocalScale: {x: 0.9953585, y: 0.9999344, z: 0.9999673}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 6978522028044168576}
@@ -147,8 +147,6 @@ GameObject:
   m_Component:
   - component: {fileID: 6978522028044168576}
   - component: {fileID: 1940069773330457565}
-  - component: {fileID: 3147510367890587480}
-  - component: {fileID: 2481802364740810434}
   - component: {fileID: 6579069478561151003}
   - component: {fileID: 9010261651003926526}
   m_Layer: 0
@@ -202,93 +200,6 @@ MonoBehaviour:
   AutoObjectParentSync: 1
   SyncOwnerTransformWhenParented: 1
   AllowOwnerToParent: 0
---- !u!95 &3147510367890587480
-Animator:
-  serializedVersion: 7
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1301633183130324640}
-  m_Enabled: 1
-  m_Avatar: {fileID: 9000000, guid: fc5f77d339497204b891773a7d8692a2, type: 3}
-  m_Controller: {fileID: 9100000, guid: 6ee2808493e595447b2f757a1bcf79bb, type: 2}
-  m_CullingMode: 0
-  m_UpdateMode: 0
-  m_ApplyRootMotion: 0
-  m_LinearVelocityBlending: 0
-  m_StabilizeFeet: 0
-  m_AnimatePhysics: 0
-  m_WarningMessage: 
-  m_HasTransformHierarchy: 1
-  m_AllowConstantClipSamplingOptimization: 1
-  m_KeepAnimatorStateOnDisable: 0
-  m_WriteDefaultValuesOnDisable: 0
---- !u!114 &2481802364740810434
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1301633183130324640}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: e8d0727d5ae3244e3b569694d3912374, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Unity.Netcode.Runtime::Unity.Netcode.Components.NetworkAnimator
-  ShowTopMostFoldoutHeaderGroup: 1
-  NetworkAnimatorExpanded: 0
-  AuthorityMode: 0
-  m_Animator: {fileID: 3147510367890587480}
-  TransitionStateInfoList:
-  - IsCrossFadeExit: 0
-    Layer: 0
-    OriginatingState: 1359940412
-    DestinationState: -1631188582
-    TransitionDuration: 0.25
-    TriggerNameHash: -1631188582
-    TransitionIndex: 0
-  - IsCrossFadeExit: 0
-    Layer: 0
-    OriginatingState: -1631188582
-    DestinationState: -623834368
-    TransitionDuration: 0.25
-    TriggerNameHash: -623834368
-    TransitionIndex: 0
-  - IsCrossFadeExit: 0
-    Layer: 0
-    OriginatingState: -623834368
-    DestinationState: -947317503
-    TransitionDuration: 0.25
-    TriggerNameHash: -947317503
-    TransitionIndex: 0
-  AnimatorParameterEntries:
-    ParameterEntries:
-    - name: Anim_BackToBack
-      NameHash: 1359940412
-      Synchronize: 1
-      ParameterType: 9
-    - name: Anim_WalkingAway
-      NameHash: -1631188582
-      Synchronize: 1
-      ParameterType: 9
-    - name: Anim_Turn_Ready
-      NameHash: -623834368
-      Synchronize: 1
-      ParameterType: 9
-    - name: Anim_FastDraw_Shoot
-      NameHash: -947317503
-      Synchronize: 1
-      ParameterType: 9
-    - name: Anim_GetShot_Death
-      NameHash: -1402196002
-      Synchronize: 0
-      ParameterType: 9
-    - name: Anim_Foul_Disqualified
-      NameHash: 387318006
-      Synchronize: 0
-      ParameterType: 9
-  AnimatorParametersExpanded: 0
 --- !u!82 &6579069478561151003
 AudioSource:
   m_ObjectHideFlags: 0
@@ -403,7 +314,7 @@ MonoBehaviour:
   localAudio: {fileID: 6579069478561151003}
   gunShotSFX: {fileID: 0}
   muzzleFlash: {fileID: 5309061870710555943}
-  animator: {fileID: 3147510367890587480}
+  animator: {fileID: 8209431458895992754}
 --- !u!1 &5331782407520553877
 GameObject:
   m_ObjectHideFlags: 0
@@ -5288,6 +5199,22 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -3480699329000672020, guid: fc5f77d339497204b891773a7d8692a2, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.99526
+      objectReference: {fileID: 0}
+    - target: {fileID: -3480699329000672020, guid: fc5f77d339497204b891773a7d8692a2, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0.00027342
+      objectReference: {fileID: 0}
+    - target: {fileID: -3480699329000672020, guid: fc5f77d339497204b891773a7d8692a2, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.10186
+      objectReference: {fileID: 0}
+    - target: {fileID: -3480699329000672020, guid: fc5f77d339497204b891773a7d8692a2, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -0.0000013326
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: fc5f77d339497204b891773a7d8692a2, type: 3}
       propertyPath: m_Name
       value: Cowboy_Model
@@ -5308,5 +5235,10 @@ PrefabInstance:
 --- !u!4 &2814167842492272072 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: fc5f77d339497204b891773a7d8692a2, type: 3}
+  m_PrefabInstance: {fileID: 2343938627721570851}
+  m_PrefabAsset: {fileID: 0}
+--- !u!95 &8209431458895992754 stripped
+Animator:
+  m_CorrespondingSourceObject: {fileID: 5866666021909216657, guid: fc5f77d339497204b891773a7d8692a2, type: 3}
   m_PrefabInstance: {fileID: 2343938627721570851}
   m_PrefabAsset: {fileID: 0}
