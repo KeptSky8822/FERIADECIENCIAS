@@ -1,0 +1,46 @@
+fileFormatVersion: 2
+guid: 60426f1f234afaa418e2a7653d7e3174
+ScriptedImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 2
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 11500000, guid: 715df9372183c47e389bb6e19fbc3b52, type: 3}
+  editorImportSettings:
+    generateSecondaryUVSet: 0
+  importSettings:
+    nodeNameMethod: 1
+    animationMethod: 2
+    generateMipMaps: 1
+    texturesReadable: 0
+    defaultMinFilterMode: 9729
+    defaultMagFilterMode: 9729
+    anisotropicFilterLevel: 1
+  instantiationSettings:
+    mask: -1
+    layer: 0
+    skinUpdateWhenOffscreen: 1
+    lightIntensityFactor: 1
+    sceneObjectCreation: 2
+  assetDependencies:
+  - type: 0
+    originalUri: Assets\Models\Modelos nuevo mapa\low_poly_cowboy_hat\scene.bin
+    assetPath: Assets\Models\Modelos nuevo mapa\low_poly_cowboy_hat\scene.bin
+  - type: 1
+    originalUri: Assets\Models\Modelos nuevo mapa\low_poly_cowboy_hat\textures\02_-_Default_baseColor.jpeg
+    assetPath: Assets\Models\Modelos nuevo mapa\low_poly_cowboy_hat\textures\02_-_Default_baseColor.jpeg
+  - type: 1
+    originalUri: Assets\Models\Modelos nuevo mapa\low_poly_cowboy_hat\textures\02_-_Default_normal.png
+    assetPath: Assets\Models\Modelos nuevo mapa\low_poly_cowboy_hat\textures\02_-_Default_normal.png
+  - type: 1
+    originalUri: Assets\Models\Modelos nuevo mapa\low_poly_cowboy_hat\textures\03_-_Default_baseColor.jpeg
+    assetPath: Assets\Models\Modelos nuevo mapa\low_poly_cowboy_hat\textures\03_-_Default_baseColor.jpeg
+  - type: 1
+    originalUri: Assets\Models\Modelos nuevo mapa\low_poly_cowboy_hat\textures\03_-_Default_normal.png
+    assetPath: Assets\Models\Modelos nuevo mapa\low_poly_cowboy_hat\textures\03_-_Default_normal.png
+  - type: 1
+    originalUri: Assets\Models\Modelos nuevo mapa\low_poly_cowboy_hat\textures\07_-_Default_baseColor.jpeg
+    assetPath: Assets\Models\Modelos nuevo mapa\low_poly_cowboy_hat\textures\07_-_Default_baseColor.jpeg
+  reportItems: []

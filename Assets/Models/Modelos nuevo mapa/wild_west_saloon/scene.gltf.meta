@@ -1,0 +1,133 @@
+fileFormatVersion: 2
+guid: ac13911277866f54283b2ed141d346b9
+ScriptedImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 2
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 11500000, guid: 715df9372183c47e389bb6e19fbc3b52, type: 3}
+  editorImportSettings:
+    generateSecondaryUVSet: 0
+  importSettings:
+    nodeNameMethod: 1
+    animationMethod: 2
+    generateMipMaps: 1
+    texturesReadable: 0
+    defaultMinFilterMode: 9729
+    defaultMagFilterMode: 9729
+    anisotropicFilterLevel: 1
+  instantiationSettings:
+    mask: -1
+    layer: 0
+    skinUpdateWhenOffscreen: 1
+    lightIntensityFactor: 1
+    sceneObjectCreation: 2
+  assetDependencies:
+  - type: 0
+    originalUri: Assets\Models\Modelos nuevo mapa\wild_west_saloon\scene.bin
+    assetPath: Assets\Models\Modelos nuevo mapa\wild_west_saloon\scene.bin
+  - type: 1
+    originalUri: Assets\Models\Modelos nuevo mapa\wild_west_saloon\textures\floorLP_mat_baseColor.png
+    assetPath: Assets\Models\Modelos nuevo mapa\wild_west_saloon\textures\floorLP_mat_baseColor.png
+  - type: 1
+    originalUri: Assets\Models\Modelos nuevo mapa\wild_west_saloon\textures\floorLP_mat_metallicRoughness.png
+    assetPath: Assets\Models\Modelos nuevo mapa\wild_west_saloon\textures\floorLP_mat_metallicRoughness.png
+  - type: 1
+    originalUri: Assets\Models\Modelos nuevo mapa\wild_west_saloon\textures\floorLP_mat_normal.png
+    assetPath: Assets\Models\Modelos nuevo mapa\wild_west_saloon\textures\floorLP_mat_normal.png
+  - type: 1
+    originalUri: Assets\Models\Modelos nuevo mapa\wild_west_saloon\textures\wallsLP_mat_baseColor.png
+    assetPath: Assets\Models\Modelos nuevo mapa\wild_west_saloon\textures\wallsLP_mat_baseColor.png
+  - type: 1
+    originalUri: Assets\Models\Modelos nuevo mapa\wild_west_saloon\textures\wallsLP_mat_metallicRoughness.png
+    assetPath: Assets\Models\Modelos nuevo mapa\wild_west_saloon\textures\wallsLP_mat_metallicRoughness.png
+  - type: 1
+    originalUri: Assets\Models\Modelos nuevo mapa\wild_west_saloon\textures\wallsLP_mat_normal.png
+    assetPath: Assets\Models\Modelos nuevo mapa\wild_west_saloon\textures\wallsLP_mat_normal.png
+  - type: 1
+    originalUri: Assets\Models\Modelos nuevo mapa\wild_west_saloon\textures\balconyLP_mat_baseColor.png
+    assetPath: Assets\Models\Modelos nuevo mapa\wild_west_saloon\textures\balconyLP_mat_baseColor.png
+  - type: 1
+    originalUri: Assets\Models\Modelos nuevo mapa\wild_west_saloon\textures\balconyLP_mat_metallicRoughness.png
+    assetPath: Assets\Models\Modelos nuevo mapa\wild_west_saloon\textures\balconyLP_mat_metallicRoughness.png
+  - type: 1
+    originalUri: Assets\Models\Modelos nuevo mapa\wild_west_saloon\textures\balconyLP_mat_normal.png
+    assetPath: Assets\Models\Modelos nuevo mapa\wild_west_saloon\textures\balconyLP_mat_normal.png
+  - type: 1
+    originalUri: Assets\Models\Modelos nuevo mapa\wild_west_saloon\textures\windows_mat_baseColor.png
+    assetPath: Assets\Models\Modelos nuevo mapa\wild_west_saloon\textures\windows_mat_baseColor.png
+  - type: 1
+    originalUri: Assets\Models\Modelos nuevo mapa\wild_west_saloon\textures\windows_mat_metallicRoughness.png
+    assetPath: Assets\Models\Modelos nuevo mapa\wild_west_saloon\textures\windows_mat_metallicRoughness.png
+  - type: 1
+    originalUri: Assets\Models\Modelos nuevo mapa\wild_west_saloon\textures\windows_mat_normal.png
+    assetPath: Assets\Models\Modelos nuevo mapa\wild_west_saloon\textures\windows_mat_normal.png
+  - type: 1
+    originalUri: Assets\Models\Modelos nuevo mapa\wild_west_saloon\textures\bench_mat_baseColor.png
+    assetPath: Assets\Models\Modelos nuevo mapa\wild_west_saloon\textures\bench_mat_baseColor.png
+  - type: 1
+    originalUri: Assets\Models\Modelos nuevo mapa\wild_west_saloon\textures\bench_mat_metallicRoughness.png
+    assetPath: Assets\Models\Modelos nuevo mapa\wild_west_saloon\textures\bench_mat_metallicRoughness.png
+  - type: 1
+    originalUri: Assets\Models\Modelos nuevo mapa\wild_west_saloon\textures\bench_mat_normal.png
+    assetPath: Assets\Models\Modelos nuevo mapa\wild_west_saloon\textures\bench_mat_normal.png
+  - type: 1
+    originalUri: Assets\Models\Modelos nuevo mapa\wild_west_saloon\textures\cubeBox_mat_baseColor.png
+    assetPath: Assets\Models\Modelos nuevo mapa\wild_west_saloon\textures\cubeBox_mat_baseColor.png
+  - type: 1
+    originalUri: Assets\Models\Modelos nuevo mapa\wild_west_saloon\textures\cubeBox_mat_metallicRoughness.png
+    assetPath: Assets\Models\Modelos nuevo mapa\wild_west_saloon\textures\cubeBox_mat_metallicRoughness.png
+  - type: 1
+    originalUri: Assets\Models\Modelos nuevo mapa\wild_west_saloon\textures\cubeBox_mat_normal.png
+    assetPath: Assets\Models\Modelos nuevo mapa\wild_west_saloon\textures\cubeBox_mat_normal.png
+  - type: 1
+    originalUri: Assets\Models\Modelos nuevo mapa\wild_west_saloon\textures\rectangleBox_mat_baseColor.png
+    assetPath: Assets\Models\Modelos nuevo mapa\wild_west_saloon\textures\rectangleBox_mat_baseColor.png
+  - type: 1
+    originalUri: Assets\Models\Modelos nuevo mapa\wild_west_saloon\textures\rectangleBox_mat_metallicRoughness.png
+    assetPath: Assets\Models\Modelos nuevo mapa\wild_west_saloon\textures\rectangleBox_mat_metallicRoughness.png
+  - type: 1
+    originalUri: Assets\Models\Modelos nuevo mapa\wild_west_saloon\textures\rectangleBox_mat_normal.png
+    assetPath: Assets\Models\Modelos nuevo mapa\wild_west_saloon\textures\rectangleBox_mat_normal.png
+  - type: 1
+    originalUri: Assets\Models\Modelos nuevo mapa\wild_west_saloon\textures\door_mat_baseColor.png
+    assetPath: Assets\Models\Modelos nuevo mapa\wild_west_saloon\textures\door_mat_baseColor.png
+  - type: 1
+    originalUri: Assets\Models\Modelos nuevo mapa\wild_west_saloon\textures\door_mat_metallicRoughness.png
+    assetPath: Assets\Models\Modelos nuevo mapa\wild_west_saloon\textures\door_mat_metallicRoughness.png
+  - type: 1
+    originalUri: Assets\Models\Modelos nuevo mapa\wild_west_saloon\textures\door_mat_normal.png
+    assetPath: Assets\Models\Modelos nuevo mapa\wild_west_saloon\textures\door_mat_normal.png
+  - type: 1
+    originalUri: Assets\Models\Modelos nuevo mapa\wild_west_saloon\textures\barrel_mat_baseColor.png
+    assetPath: Assets\Models\Modelos nuevo mapa\wild_west_saloon\textures\barrel_mat_baseColor.png
+  - type: 1
+    originalUri: Assets\Models\Modelos nuevo mapa\wild_west_saloon\textures\barrel_mat_metallicRoughness.png
+    assetPath: Assets\Models\Modelos nuevo mapa\wild_west_saloon\textures\barrel_mat_metallicRoughness.png
+  - type: 1
+    originalUri: Assets\Models\Modelos nuevo mapa\wild_west_saloon\textures\barrel_mat_normal.png
+    assetPath: Assets\Models\Modelos nuevo mapa\wild_west_saloon\textures\barrel_mat_normal.png
+  - type: 1
+    originalUri: Assets\Models\Modelos nuevo mapa\wild_west_saloon\textures\tableChair_mat_baseColor.png
+    assetPath: Assets\Models\Modelos nuevo mapa\wild_west_saloon\textures\tableChair_mat_baseColor.png
+  - type: 1
+    originalUri: Assets\Models\Modelos nuevo mapa\wild_west_saloon\textures\tableChair_mat_metallicRoughness.png
+    assetPath: Assets\Models\Modelos nuevo mapa\wild_west_saloon\textures\tableChair_mat_metallicRoughness.png
+  - type: 1
+    originalUri: Assets\Models\Modelos nuevo mapa\wild_west_saloon\textures\tableChair_mat_normal.png
+    assetPath: Assets\Models\Modelos nuevo mapa\wild_west_saloon\textures\tableChair_mat_normal.png
+  - type: 1
+    originalUri: Assets\Models\Modelos nuevo mapa\wild_west_saloon\textures\horseFeeder_mat_baseColor.png
+    assetPath: Assets\Models\Modelos nuevo mapa\wild_west_saloon\textures\horseFeeder_mat_baseColor.png
+  - type: 1
+    originalUri: Assets\Models\Modelos nuevo mapa\wild_west_saloon\textures\horseFeeder_mat_metallicRoughness.png
+    assetPath: Assets\Models\Modelos nuevo mapa\wild_west_saloon\textures\horseFeeder_mat_metallicRoughness.png
+  - type: 1
+    originalUri: Assets\Models\Modelos nuevo mapa\wild_west_saloon\textures\horseFeeder_mat_normal.png
+    assetPath: Assets\Models\Modelos nuevo mapa\wild_west_saloon\textures\horseFeeder_mat_normal.png
+  - type: 1
+    originalUri: Assets\Models\Modelos nuevo mapa\wild_west_saloon\textures\ground_mat_baseColor.jpeg
+    assetPath: Assets\Models\Modelos nuevo mapa\wild_west_saloon\textures\ground_mat_baseColor.jpeg
+  reportItems: []

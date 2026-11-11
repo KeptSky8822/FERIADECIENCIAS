@@ -1,0 +1,395 @@
+{
+  "accessors": [
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 680,
+      "max": [
+        15.729469299316406,
+        1057.4608154296875,
+        302.11004638671875
+      ],
+      "min": [
+        -55.947792053222656,
+        738.1895751953125,
+        -156.03695678710938
+      ],
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "byteOffset": 8160,
+      "componentType": 5126,
+      "count": 680,
+      "max": [
+        1.0,
+        0.9999966025352478,
+        0.9999967217445374
+      ],
+      "min": [
+        -1.0,
+        -0.9999967217445374,
+        -0.9999967813491821
+      ],
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 680,
+      "max": [
+        0.5396485328674316,
+        0.9892312288284302
+      ],
+      "min": [
+        0.015352874994277954,
+        0.020341066643595695
+      ],
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 0,
+      "componentType": 5125,
+      "count": 1020,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 2,
+      "byteOffset": 16320,
+      "componentType": 5126,
+      "count": 4614,
+      "max": [
+        121.73466491699219,
+        999.8253173828125,
+        303.8374938964844
+      ],
+      "min": [
+        -121.86343383789063,
+        -2.3972318172454834,
+        -119.89562225341797
+      ],
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "byteOffset": 71688,
+      "componentType": 5126,
+      "count": 4614,
+      "max": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "min": [
+        -1.0,
+        -1.0,
+        -1.0
+      ],
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 1,
+      "byteOffset": 5440,
+      "componentType": 5126,
+      "count": 4614,
+      "max": [
+        0.5489634871482849,
+        0.9995368123054504
+      ],
+      "min": [
+        0.00046312707127071917,
+        0.00046312707127071917
+      ],
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 0,
+      "byteOffset": 4080,
+      "componentType": 5125,
+      "count": 6498,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 2,
+      "byteOffset": 127056,
+      "componentType": 5126,
+      "count": 984,
+      "max": [
+        124.56395721435547,
+        751.3115234375,
+        129.11669921875
+      ],
+      "min": [
+        -124.56395721435547,
+        -2.3772311210632324,
+        -122.4852066040039
+      ],
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "byteOffset": 138864,
+      "componentType": 5126,
+      "count": 984,
+      "max": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "min": [
+        -1.0,
+        -1.0,
+        -1.0
+      ],
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 1,
+      "byteOffset": 42352,
+      "componentType": 5126,
+      "count": 984,
+      "max": [
+        0.9715542197227478,
+        0.9990041851997375
+      ],
+      "min": [
+        0.0009958096779882908,
+        0.0009958096779882908
+      ],
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 0,
+      "byteOffset": 30072,
+      "componentType": 5125,
+      "count": 1512,
+      "type": "SCALAR"
+    }
+  ],
+  "asset": {
+    "extras": {
+      "author": "dariapr (https://sketchfab.com/dariapr)",
+      "license": "SKETCHFAB Standard (https://sketchfab.com/licenses)",
+      "source": "https://sketchfab.com/3d-models/lowpoly-windmill-e24afe8c45ba4e3ebc217cb2ac54645e",
+      "title": "LowPoly Windmill"
+    },
+    "generator": "Sketchfab-15.49.0",
+    "version": "2.0"
+  },
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteLength": 36120,
+      "name": "floatBufferViews",
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteLength": 50224,
+      "byteOffset": 36120,
+      "byteStride": 8,
+      "name": "floatBufferViews",
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteLength": 150672,
+      "byteOffset": 86344,
+      "byteStride": 12,
+      "name": "floatBufferViews",
+      "target": 34962
+    }
+  ],
+  "buffers": [
+    {
+      "byteLength": 237016,
+      "uri": "scene.bin"
+    }
+  ],
+  "materials": [
+    {
+      "doubleSided": true,
+      "name": "M_WWC-Metal-Chrome",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.19699729831425294,
+          0.206973957434683,
+          0.23352286293327396,
+          1.0
+        ],
+        "roughnessFactor": 0.550474820494691
+      }
+    },
+    {
+      "doubleSided": true,
+      "name": "M_WWC-Metal-Black",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.0469614,
+          0.0469614,
+          0.0469614,
+          1.0
+        ],
+        "roughnessFactor": 0.4773317404395899
+      }
+    },
+    {
+      "doubleSided": true,
+      "name": "M_WWC-Wood-Dark",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.02598358928331972,
+          0.01367545501091052,
+          0.009131294876327242,
+          1.0
+        ],
+        "metallicFactor": 0.0,
+        "roughnessFactor": 0.7481927563969718
+      }
+    }
+  ],
+  "meshes": [
+    {
+      "name": "SM_DariaPR_WindMill.Chrome_M_WWC-Metal-Chrome_0",
+      "primitives": [
+        {
+          "attributes": {
+            "NORMAL": 1,
+            "POSITION": 0,
+            "TEXCOORD_0": 2
+          },
+          "indices": 3,
+          "material": 0,
+          "mode": 4
+        }
+      ]
+    },
+    {
+      "name": "SM_DariaPR_WindMill.Metal_M_WWC-Metal-Black_0",
+      "primitives": [
+        {
+          "attributes": {
+            "NORMAL": 5,
+            "POSITION": 4,
+            "TEXCOORD_0": 6
+          },
+          "indices": 7,
+          "material": 1,
+          "mode": 4
+        }
+      ]
+    },
+    {
+      "name": "SM_DariaPR_WindMill.Wood_M_WWC-Wood-Dark_0",
+      "primitives": [
+        {
+          "attributes": {
+            "NORMAL": 9,
+            "POSITION": 8,
+            "TEXCOORD_0": 10
+          },
+          "indices": 11,
+          "material": 2,
+          "mode": 4
+        }
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "children": [
+        1
+      ],
+      "matrix": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        2.220446049250313e-16,
+        -1.0,
+        0.0,
+        0.0,
+        1.0,
+        2.220446049250313e-16,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "name": "Sketchfab_model"
+    },
+    {
+      "children": [
+        2
+      ],
+      "matrix": [
+        0.009999999776482582,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.009999999776482582,
+        0.0,
+        0.0,
+        -0.009999999776482582,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "name": "2436cf2da69a4eddbe6e98381b0dd65f.fbx"
+    },
+    {
+      "children": [
+        3,
+        5,
+        7
+      ],
+      "name": "RootNode"
+    },
+    {
+      "children": [
+        4
+      ],
+      "name": "SM_DariaPR_WindMill.Chrome"
+    },
+    {
+      "mesh": 0,
+      "name": "SM_DariaPR_WindMill.Chrome_M_WWC-Metal-Chrome_0"
+    },
+    {
+      "children": [
+        6
+      ],
+      "name": "SM_DariaPR_WindMill.Metal"
+    },
+    {
+      "mesh": 1,
+      "name": "SM_DariaPR_WindMill.Metal_M_WWC-Metal-Black_0"
+    },
+    {
+      "children": [
+        8
+      ],
+      "name": "SM_DariaPR_WindMill.Wood"
+    },
+    {
+      "mesh": 2,
+      "name": "SM_DariaPR_WindMill.Wood_M_WWC-Wood-Dark_0"
+    }
+  ],
+  "scene": 0,
+  "scenes": [
+    {
+      "name": "Sketchfab_Scene",
+      "nodes": [
+        0
+      ]
+    }
+  ]
+}

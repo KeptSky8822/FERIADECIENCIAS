@@ -1,0 +1,11 @@
+Model Information:
+* title:	Wild West - Carriage
+* source:	https://sketchfab.com/3d-models/wild-west-carriage-fa88f19121de41c0aa2a74c6d20ef95b
+* author:	ta.holovan (https://sketchfab.com/ta.holovan)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Wild West - Carriage" (https://sketchfab.com/3d-models/wild-west-carriage-fa88f19121de41c0aa2a74c6d20ef95b) by ta.holovan (https://sketchfab.com/ta.holovan) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)

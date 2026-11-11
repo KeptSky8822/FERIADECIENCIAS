@@ -1,0 +1,11 @@
+Model Information:
+* title:	General Store
+* source:	https://sketchfab.com/3d-models/general-store-4963b8b47209465ab87837d18e0da760
+* author:	abi (https://sketchfab.com/abicreates.jpg)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "General Store" (https://sketchfab.com/3d-models/general-store-4963b8b47209465ab87837d18e0da760) by abi (https://sketchfab.com/abicreates.jpg) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)

@@ -1,0 +1,171 @@
+content = open('Assets/Script/ScoreDataHandler.cs', encoding='utf-8').read()
+
+new_content = '''using System.Collections.Generic;
+using System.IO;
+using UnityEngine;
+
+[System.Serializable]
+public class ScoreEntry
+{
+    public string playerName;
+    public float bestTime;
+    public string status; // Mostrará "N/A" o el tiempo en segundos (ej. "0.245s")
+}
+
+[System.Serializable]
+public class LeaderboardData
+{
+    public List<ScoreEntry> entries = new List<ScoreEntry>();
+}
+
+public static class ScoreDataHandler
+{
+    private static string sharedPath;
+    private static string localPath;
+
+    private static string GetSharedPath()
+    {
+        if (!string.IsNullOrEmpty(sharedPath)) return sharedPath;
+
+        string configPath = Path.Combine(Application.dataPath, "../config.txt");
+        string hostIp = "127.0.0.1";
+
+        try
+        {
+            if (File.Exists(configPath))
+            {
+                string ipLeida = File.ReadAllText(configPath).Trim();
+                if (!string.IsNullOrEmpty(ipLeida))
+                {
+                    hostIp = ipLeida;
+                }
+            }
+        }
+        catch (System.Exception e)
+        {
+            Debug.LogWarning("No se pudo leer config.txt para ruta compartida: " + e.Message);
+        }
+
+        sharedPath = Path.Combine("\\\\\\" + hostIp + "\\\\RankingCompartido", "duel_leaderboard.json");
+        return sharedPath;
+    }
+
+    private static string GetLocalPath()
+    {
+        if (!string.IsNullOrEmpty(localPath)) return localPath;
+        localPath = Path.Combine(Application.persistentDataPath, "duel_leaderboard.json");
+        return localPath;
+    }
+
+    private static string GetFilePath()
+    {
+        string shared = GetSharedPath();
+        try
+        {
+            string dir = Path.GetDirectoryName(shared);
+            if (!string.IsNullOrEmpty(dir) && Directory.Exists(dir))
+            {
+                return shared;
+            }
+        }
+        catch
+        {
+        }
+
+        return GetLocalPath();
+    }
+
+    public static void SaveScore(string playerName, float time)
+    {
+        try
+        {
+            LeaderboardData data = LoadLeaderboard();
+
+            bool isValidTime = time > 0f;
+            string statusDisplay = isValidTime ? time.ToString("F3") + "s" : "N/A";
+
+            data.entries.Add(new ScoreEntry
+            {
+                playerName = playerName,
+                bestTime = time,
+                status = statusDisplay
+            });
+
+            data.entries.Sort((a, b) => {
+                bool aValid = a.bestTime > 0f;
+                bool bValid = b.bestTime > 0f;
+                if (aValid && bValid) return a.bestTime.CompareTo(b.bestTime);
+                if (aValid && !bValid) return -1;
+                if (!aValid && bValid) return 1;
+                return 0;
+            });
+
+            if (data.entries.Count > 15)
+            {
+                data.entries.RemoveRange(15, data.entries.Count - 15);
+            }
+
+            string json = JsonUtility.ToJson(data, true);
+            string filePath = GetFilePath();
+            string dirPath = Path.GetDirectoryName(filePath);
+
+            if (!string.IsNullOrEmpty(dirPath) && !Directory.Exists(dirPath))
+            {
+                Directory.CreateDirectory(dirPath);
+            }
+
+            File.WriteAllText(filePath, json);
+
+            try
+            {
+                File.WriteAllText(GetLocalPath(), json);
+            }
+            catch
+            {
+            }
+
+            Debug.Log("Registro guardado: " + playerName + " - " + statusDisplay + " | " + filePath);
+        }
+        catch (System.Exception e)
+        {
+            Debug.LogError("Error al guardar el JSON: " + e.Message);
+        }
+    }
+
+    public static LeaderboardData LoadLeaderboard()
+    {
+        string shared = GetSharedPath();
+        try
+        {
+            if (File.Exists(shared))
+            {
+                string json = File.ReadAllText(shared);
+                LeaderboardData data = JsonUtility.FromJson<LeaderboardData>(json);
+                if (data != null) return data;
+            }
+        }
+        catch (System.Exception e)
+        {
+            Debug.LogWarning("No se pudo leer desde ruta compartida: " + e.Message);
+        }
+
+        string local = GetLocalPath();
+        if (File.Exists(local))
+        {
+            try
+            {
+                string json = File.ReadAllText(local);
+                return JsonUtility.FromJson<LeaderboardData>(json) ?? new LeaderboardData();
+            }
+            catch
+            {
+            }
+        }
+
+        return new LeaderboardData();
+    }
+}
+'''
+
+open('Assets/Script/ScoreDataHandler.cs', 'w', encoding='utf-8').write(new_content)
+print('done')

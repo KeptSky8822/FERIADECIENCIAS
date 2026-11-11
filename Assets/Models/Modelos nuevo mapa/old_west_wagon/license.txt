@@ -1,0 +1,11 @@
+Model Information:
+* title:	Old west wagon
+* source:	https://sketchfab.com/3d-models/old-west-wagon-e820b6ab3b2543ebb9a671d001196bbf
+* author:	Víctor Hernández (https://sketchfab.com/victorhugohc)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Old west wagon" (https://sketchfab.com/3d-models/old-west-wagon-e820b6ab3b2543ebb9a671d001196bbf) by Víctor Hernández (https://sketchfab.com/victorhugohc) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
