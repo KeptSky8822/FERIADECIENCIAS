@@ -13,10 +13,25 @@ public class RankingManager : MonoBehaviour
     [SerializeField] private Color bronzeColor = new Color(0.8f, 0.5f, 0.2f, 1f);
     [SerializeField] private Color normalTextColor = Color.white;
 
+    [Header("Actualización Automática (Pantalla Paralela / TV Público)")]
+    [Tooltip("Si está activo, recarga automáticamente el archivo de puntajes cada X segundos.")]
+    [SerializeField] private bool autoActualizar = true;
+    [SerializeField] private float intervaloSegundos = 3f;
+
     void OnEnable()
     {
         // Se ejecuta cada vez que abres el panel del ranking
         CargarYMostrarRanking();
+
+        if (autoActualizar)
+        {
+            InvokeRepeating(nameof(CargarYMostrarRanking), intervaloSegundos, intervaloSegundos);
+        }
+    }
+
+    void OnDisable()
+    {
+        CancelInvoke(nameof(CargarYMostrarRanking));
     }
 
     public void CargarYMostrarRanking()

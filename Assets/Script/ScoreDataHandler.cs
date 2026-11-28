@@ -120,25 +120,43 @@ public static class ScoreDataHandler
             }
 
             string json = JsonUtility.ToJson(data, true);
-            string filePath = GetFilePath();
-            string dirPath = Path.GetDirectoryName(filePath);
 
-            if (!string.IsNullOrEmpty(dirPath) && !Directory.Exists(dirPath))
-            {
-                Directory.CreateDirectory(dirPath);
-            }
-
-            File.WriteAllText(filePath, json);
-
+            // 1) Guardar SIEMPRE en almacenamiento local primero (garantiza que no se pierda nada si la red falla)
             try
             {
-                File.WriteAllText(GetLocalPath(), json);
+                string localPath = GetLocalPath();
+                string localDir = Path.GetDirectoryName(localPath);
+                if (!string.IsNullOrEmpty(localDir) && !Directory.Exists(localDir))
+                {
+                    Directory.CreateDirectory(localDir);
+                }
+                File.WriteAllText(localPath, json);
+                Debug.Log($"[ScoreDataHandler] Guardado local exitoso: {playerName} - {statusDisplay}");
             }
-            catch
+            catch (System.Exception localEx)
             {
+                Debug.LogWarning("[ScoreDataHandler] No se pudo guardar copia local: " + localEx.Message);
             }
 
-            Debug.Log("Registro guardado: " + playerName + " - " + statusDisplay + " | " + filePath);
+            // 2) Guardar en ruta compartida o carpeta directa si es distinta a la local
+            string targetPath = GetFilePath();
+            if (!string.IsNullOrEmpty(targetPath) && targetPath != GetLocalPath())
+            {
+                try
+                {
+                    string dirPath = Path.GetDirectoryName(targetPath);
+                    if (!string.IsNullOrEmpty(dirPath) && !Directory.Exists(dirPath))
+                    {
+                        Directory.CreateDirectory(dirPath);
+                    }
+                    File.WriteAllText(targetPath, json);
+                    Debug.Log($"[ScoreDataHandler] Guardado en ranking compartido exitoso: {targetPath}");
+                }
+                catch (System.Exception netEx)
+                {
+                    Debug.LogWarning("[ScoreDataHandler] No se pudo escribir en ruta compartida (" + targetPath + "): " + netEx.Message);
+                }
+            }
         }
         catch (System.Exception e)
         {

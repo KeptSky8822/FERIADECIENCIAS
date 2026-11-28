@@ -53,6 +53,7 @@ public class SerialReader : MonoBehaviour
             _isRunning = true;
 
             _readThread = new Thread(ReadSerial);
+            _readThread.IsBackground = true;
             _readThread.Start();
             Debug.Log($"Puerto Serial Bluetooth ({portName}) abierto con éxito.");
         }
@@ -153,12 +154,12 @@ public class SerialReader : MonoBehaviour
         // Formato esperado enviado por el ESP32: "BOTON,ACC_X,ACC_Y,ACC_Z"
         string[] tokens = message.Split(',');
 
-        if (tokens.Length == 4)
+        if (tokens.Length >= 4)
         {
-            if (int.TryParse(tokens[0], out int newButtonState) &&
-                float.TryParse(tokens[1], NumberStyles.Float, CultureInfo.InvariantCulture, out float x) &&
-                float.TryParse(tokens[2], NumberStyles.Float, CultureInfo.InvariantCulture, out float y) &&
-                float.TryParse(tokens[3], NumberStyles.Float, CultureInfo.InvariantCulture, out float z))
+            if (int.TryParse(tokens[0].Trim(), out int newButtonState) &&
+                float.TryParse(tokens[1].Trim(), NumberStyles.Float, CultureInfo.InvariantCulture, out float x) &&
+                float.TryParse(tokens[2].Trim(), NumberStyles.Float, CultureInfo.InvariantCulture, out float y) &&
+                float.TryParse(tokens[3].Trim(), NumberStyles.Float, CultureInfo.InvariantCulture, out float z))
             {
                 buttonState = newButtonState;
                 accX = x;

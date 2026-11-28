@@ -10,6 +10,10 @@ public class MainMenuController : MonoBehaviour
     [SerializeField] private GameObject mainMenuPanel;
     [SerializeField] private GameObject howToPlayModal;
     [SerializeField] private GameObject optionsPanel;
+    [SerializeField] private GameObject creditsPanel;
+
+    [Header("Botones Opcionales")]
+    [SerializeField] private Button creditsButton;
 
     [Header("Audio de Fondo")]
     [SerializeField] private AudioSource backgroundMusicSource;
@@ -65,8 +69,53 @@ public class MainMenuController : MonoBehaviour
 
     private void Start()
     {
+        InitCreditsReferences();
         ShowMainMenu();
         RegisterAllButtons();
+    }
+
+    private void InitCreditsReferences()
+    {
+        // 1. Si no se asignó en el Inspector, buscar panel de créditos por nombre común
+        if (creditsPanel == null)
+        {
+            Transform parentCanvas = mainMenuPanel != null ? mainMenuPanel.transform.parent : transform.parent;
+            if (parentCanvas != null)
+            {
+                Transform found = parentCanvas.Find("CreditsPanel")
+                               ?? parentCanvas.Find("CreditosPanel")
+                               ?? parentCanvas.Find("CreditsModal")
+                               ?? parentCanvas.Find("CreditosModal")
+                               ?? parentCanvas.Find("Credits")
+                               ?? parentCanvas.Find("Creditos");
+                if (found != null)
+                {
+                    creditsPanel = found.gameObject;
+                }
+            }
+        }
+
+        // 2. Si no se asignó el botón de créditos, buscarlo dentro de mainMenuPanel
+        if (creditsButton == null && mainMenuPanel != null)
+        {
+            Button[] buttons = mainMenuPanel.GetComponentsInChildren<Button>(true);
+            foreach (Button btn in buttons)
+            {
+                if (btn.name.Equals("Btn_Credits", System.StringComparison.OrdinalIgnoreCase) ||
+                    btn.name.Equals("Btn_Creditos", System.StringComparison.OrdinalIgnoreCase) ||
+                    btn.name.Equals("Btn_Credito", System.StringComparison.OrdinalIgnoreCase))
+                {
+                    creditsButton = btn;
+                    break;
+                }
+            }
+        }
+
+        if (creditsButton != null)
+        {
+            creditsButton.onClick.RemoveListener(OpenCredits);
+            creditsButton.onClick.AddListener(OpenCredits);
+        }
     }
 
     private void Update()
@@ -87,6 +136,7 @@ public class MainMenuController : MonoBehaviour
         if (mainMenuPanel != null) mainMenuPanel.SetActive(true);
         if (howToPlayModal != null) howToPlayModal.SetActive(false);
         if (optionsPanel != null) optionsPanel.SetActive(false);
+        if (creditsPanel != null) creditsPanel.SetActive(false);
 
         // Ocultar el lobby del UIManager al iniciar
         if (UIManager.Instance != null && UIManager.Instance.lobbyPanel != null)
@@ -303,6 +353,18 @@ public class MainMenuController : MonoBehaviour
     public void CloseOptions()
     {
         if (optionsPanel != null) optionsPanel.SetActive(false);
+    }
+
+    // --- MÉTODOS PARA CRÉDITOS ---
+    public void OpenCredits()
+    {
+        if (creditsPanel != null) creditsPanel.SetActive(true);
+        RegisterAllButtons();
+    }
+
+    public void CloseCredits()
+    {
+        if (creditsPanel != null) creditsPanel.SetActive(false);
     }
 
     public void ExitGame()
